@@ -1,9 +1,21 @@
 # proxy
 
-## TODO
+Go package for fetching and rotating proxy lists.
 
-- [ ] Fetch proxies
-- [ ] Go routines to filter out transparent proxies
-- [ ] Go routines to continuously check latency
-- [ ] Priority queue of proxies
-- [ ] Proxies have a maximum number of request per seconds to avoid API softbans
+## Install
+
+```bash
+go get github.com/chneau/proxy/v2
+```
+
+## Test
+
+```bash
+go test ./...
+```
+
+The exported helpers are in `proxy.go`; the `pkg/` directory contains the supporting parsers.
+
+## License
+
+MIT
